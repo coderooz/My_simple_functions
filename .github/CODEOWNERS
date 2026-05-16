@@ -1,0 +1,21 @@
+# These are the users/teams that will be automatically added as reviewers to PRs
+# that affect certain parts of the codebase.
+
+# Owner gets notified for all changes
+* @Coderooz
+
+# Python files
+*.py @Coderooz
+
+# Configuration files
+*.yml @Coderooz
+*.yaml @Coderooz
+*.toml @Coderooz
+*.cfg @Coderooz
+*.ini @Coderooz
+
+# Documentation
+*.md @Coderooz
+
+# GitHub workflows
+.github/ @Coderooz
