@@ -1,0 +1,15 @@
+# Code Owners for My_simple_functions
+# These owners will be automatically requested for review
+# when someone opens a pull request.
+
+# Default owner for everything
+* @coderooz
+
+# Python code
+*.py @coderooz
+
+# Documentation
+*.md @coderooz
+
+# GitHub configuration
+.github/ @coderooz
