@@ -40,7 +40,7 @@ dev = [
     "isort>=5.0.0",
     "flake8>=6.0.0",
     "mypy>=1.0.0",
-    "twine>=4.0.0",
+    "twine>=7.0.0",
 ]
 
 [project.urls]
