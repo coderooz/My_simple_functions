@@ -23,7 +23,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "pytz>=2023.3.0",
+    "pytz>=2026.3.post1",
     "requests>=2.31.0",
     "db-sqlite3>=0.0.1",
     "pandas>=2.1.3",
